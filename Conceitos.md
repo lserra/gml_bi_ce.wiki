@@ -13,7 +13,7 @@ Com o data warehouse, o usuário passa a ter acesso aos dados de forma fácil e 
 
 De posse dessa liberdade de acessar os dados e produzir os relatórios sobre o que se deseja, o time de TI fica livre para construir outros aplicativos. Aplicativos que podem ser personalizados para implementar sistemas especialistas a serem utilizados pela empresa ou departamento, a partir destas informações extraídas do data warehouse.
 
-Dar “_poder_” ao usuário, é ter a possibilidade de transformar a empresa em uma empresa mais dinâmica, ágil e criativa. 
+Dar “_poder_” ao usuário, é ter a possibilidade de transformar a empresa em uma `empresa mais dinâmica, ágil e criativa`. 
 E a melhor forma de viabilizar isso, é criando uma infra-estrutura de dados capaz de entregar estes dados.
 
 # Entendendo o que é Big Data
