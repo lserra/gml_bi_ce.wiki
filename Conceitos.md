@@ -34,6 +34,6 @@ Um filme que retrata bem a realidade do mundo corporativo, apesar de ser baseado
 
 O Data Warehouse é um conjunto de dados baseado em assuntos integrados, não voláteis, variáveis em relação ao tempo, e destinado a auxiliar em decisões de negócios. Diferentemente do Data Lake que se baseia em um grande volume de dados, voláteis ou não, com maior velocidade. 
 
-Todos os dados que uma organização gera, são coletados e armazenados em um Data Lake. Permitindo posteriormente, que os usuários se preocupem em como usá-los. Neste sentido, são mais escaláveis do que o “Data Warehouse.
+Todos os dados que uma organização gera, são coletados e armazenados em um Data Lake. Permitindo posteriormente, que os usuários se preocupem em como usá-los. Neste sentido, são mais escaláveis do que o Data Warehouse.
 
 Os dados estruturados no Data Warehouse, buscam entregar respostas para perguntas conhecidas. Enquanto que no Data Lake, na sua grande totalidade, os dados não estão estruturados e buscam entregar respostas para perguntas muitas vezes desconhecidas (business discovery).
