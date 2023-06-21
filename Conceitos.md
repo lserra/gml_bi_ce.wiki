@@ -28,7 +28,7 @@ Quem assistiu ao filme “[Moneyball](http://pt.wikipedia.org/wiki/Moneyball)”
 
 O filme apresenta como um gerente de um time de beisebol usa os dados coletados e as análises geradas, para reunir um elenco de primeira linha sem gastar muito.
 
-Um filme que retrata bem a realidade do mundo corporativo, apesar de ser baseado no esporte. Com a globalização e o modelo “just in time” a expansão virtual se tornou necessária; a partir da ultima década de 2000 houve um crescimento exponencial dos dados que já preocupavam os especialistas pela falta de espaço. Segundo estatísticas da IBM, em 2008 foram produzidos cerca de 2,5 quintilhões de bytes todos os dias e surpreendentemente 90% dos dados no mundo foram criados nos últimos dois anos, decorrente da adesão das grandes empresas à internet, como exemplo as redes sociais, dados dos GPS, dispositivos embutidos e móveis.
+Um filme que retrata bem a realidade do mundo corporativo, apesar de ser baseado no esporte.
 
 # Data Lake versus Data Warehouse
 
