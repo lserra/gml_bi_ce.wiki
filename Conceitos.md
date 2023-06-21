@@ -18,9 +18,9 @@ E a melhor forma de viabilizar isso, é criando uma infra-estrutura de dados cap
 
 # Entendendo o que é Big Data
 
-O termo "Big Data" tem sido usado para descrever conjuntos de dados que são tão grandes que os meios típicos e tradicionais de armazenamento de dados, gestão, pesquisa, análise e outro processamento tornou-se um desafio. Big Data é caracterizado pela magnitude da informação digital que pode vir de muitas fontes e formatos de dados (estruturados e não-estruturados), e os dados que podem ser processados ​​e analisados ​​para encontrar ideias e padrões usados ​​para tomar decisões com base nas informações.
+O termo "Big Data" tem sido usado para descrever conjuntos de dados que são tão grandes que os meios tradicionais de armazenamento de dados, gestão, pesquisa, análise e outro processamento tornou-se um desafio. Big Data é caracterizado pela magnitude da informação digital que pode vir de muitas fontes e formatos de dados (estruturados e não-estruturados). Além disso, os dados podem ser processados ​​e analisados ​​para encontrar ideias e padrões usados ​​para tomar decisões com base nas informações.
 
-Ou seja, podemos concluir que Big Data é definido como o conjunto de soluções tecnológicas capazes de lidar com dados digitais em volume, variedade e velocidade sem precedentes. Na prática, esta tecnologia permite analisar qualquer tipo de informação digital em tempo real, sendo fundamental para a tomada de decisões.
+Big Data, é definido como o conjunto de soluções tecnológicas que lidam com dados digitais em: volume, variedade e velocidade sem precedentes. Estas tecnologias também permitem analisar qualquer tipo de informação digital em tempo real, sendo fundamental para a tomada de decisões.
 
 ### Aplicação prática do Big Data
 
