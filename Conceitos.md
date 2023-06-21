@@ -4,17 +4,17 @@ Quer dizer que, agora, os usuários também poderão tomar decisões. Decisões 
 
 Mas, vamos pensar no seguinte: o quanto estes usuários serão eficientes em tomar decisões, se eles não possuírem os dados e as informações necessárias?
 
-Implementar um depósito de dados integrados (**data warehouse**), é uma forma eficiente de entregar esses dados. Isso não apenas libera quem necessita do dado de ficar recorrendo à diretoria e/ou gerência em cada decisão, mas, também o libera da necessidade de recorrer a área de TI, para solicitar mais este ou aquele relatório que poderia levar dias.
+Implementar um depósito de dados integrados (**data warehouse**), é uma forma eficiente de entregar esses dados.
 
-Esse “_poder_”, possibilita que os usuários (consumidores da informação), controlem o seu próprio destino – não recorrendo aos especialistas de TI, para obter dados e informações.
+Esse “_poder_”, possibilita que os usuários, controlem o seu próprio destino – não recorrendo aos especialistas de TI, para obter dados e informações.
 
-_O uso de ferramentas para a análise e exploração de dados_, a partir de um data warehouse dá aos usuários este “_poder_”. 
-Com o data warehouse, o usuário passa a ter acesso aos dados de forma fácil e rápido, podendo ainda trabalhar de formas nunca antes imaginadas. Assim, novas informações são produzidas e descobertas. E, ainda, surge uma nova forma de pensar e agir dentro da empresa. 
+_O uso de ferramentas para a análise e exploração de dados_, a partir de um _data warehouse_, dá aos usuários este “_poder_”. 
+Com o data warehouse, o usuário passa a ter acesso aos dados de forma fácil e rápido, podendo ainda trabalhar de uma forma nunca antes imaginado. Assim, novas informações são produzidas e descobertas. E, ainda, surge uma nova forma de pensar e agir dentro da empresa. 
 
-De posse dessa liberdade de acessar os dados e produzir os relatórios sobre o que se deseja, o time de TI fica livre para construir outros aplicativos. Aplicativos que podem ser personalizados para implementar sistemas especialistas a serem utilizados pela empresa ou departamento, a partir destas informações extraídas do data warehouse.
+De posse dessa liberdade de acessar os dados, e produzir os relatórios sobre o que se deseja, o time de TI fica livre para construir outros aplicativos. Aplicativos ou sistemas especialistas a serem utilizados pela empresa ou departamento, a partir destas informações extraídas do data warehouse.
 
-Dar “_poder_” ao usuário, é ter a possibilidade de transformar a empresa em uma `empresa mais dinâmica, ágil e criativa`. 
-E a melhor forma de viabilizar isso, é criando uma infra-estrutura de dados capaz de entregar estes dados.
+Dar “_poder_” ao usuário, é ter a possibilidade de _transformar a empresa_ em uma `empresa mais dinâmica, ágil e criativa`. 
+E a melhor forma de viabilizar isso, é criando uma infra-estrutura de dados para entregar estes dados.
 
 # Entendendo o que é Big Data
 
