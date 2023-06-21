@@ -11,7 +11,7 @@ Então, divirta-se!
 # Recursos
 
 - [Home](https://github.com/lserra/gml_bi_ce/wiki)
-- [Conceitos básicos](https://github.com/lserra/gml_bi_ce/wiki/Conceitos-b%C3%A1sicos)
+- [Conceitos básicos](https://github.com/lserra/gml_bi_ce/wiki/Conceitos)
 - [Como instalar](https://github.com/lserra/gml_bi_ce/wiki)
 - [Como usar o Dash tool](https://github.com/lserra/gml_bi_ce/wiki)
 - [Como usar o Eda tool](https://github.com/lserra/gml_bi_ce/wiki)
