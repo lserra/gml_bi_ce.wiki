@@ -24,7 +24,7 @@ Ou seja, podemos concluir que Big Data é definido como o conjunto de soluções
 
 ### Aplicação prática do Big Data
 
-Quem assistiu ao filme: “[Moneyball](http://pt.wikipedia.org/wiki/Moneyball)” (O homem que mudou o jogo) com o ator Brad Pitt, no qual o gerente de um time de beisebol usa os conceitos e as técnicas de Big Data para reunir um elenco de primeira linha sem gastar muito.
+Quem assistiu ao filme: “[Moneyball](http://pt.wikipedia.org/wiki/Moneyball)” (O homem que mudou o jogo), no qual o gerente de um time de beisebol usa os conceitos e as técnicas de Big Data para reunir um elenco de primeira linha sem gastar muito.
 
 Um filme que retrata bem a realidade do mundo corporativo apesar de ser baseado no esporte. Com a globalização e o modelo “just in time” a expansão virtual se tornou necessária; a partir da ultima década de 2000 houve um crescimento exponencial dos dados que já preocupavam os especialistas pela falta de espaço. Segundo estatísticas da IBM, em 2008 foram produzidos cerca de 2,5 quintilhões de bytes todos os dias e surpreendentemente 90% dos dados no mundo foram criados nos últimos dois anos, decorrente da adesão das grandes empresas à internet, como exemplo as redes sociais, dados dos GPS, dispositivos embutidos e móveis.
 
