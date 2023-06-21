@@ -1,4 +1,4 @@
-# Get More Leads
+# Sobre o App
 
 Welcome to the GML BI Community Edition wiki!
 
@@ -8,7 +8,7 @@ Aqui você vai encontrar alguns conceitos e dicas sobre como usar a ferramenta.
 
 Então, divirta-se!
 
-# Índice
+# Recursos
 
 - [Home](https://github.com/lserra/gml_bi_ce/wiki)
 - [Conceitos básicos](https://github.com/lserra/gml_bi_ce/wiki)
