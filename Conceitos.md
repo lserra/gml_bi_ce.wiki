@@ -30,8 +30,10 @@ O filme apresenta como um gerente de um time de beisebol usa os dados coletados 
 
 Um filme que retrata bem a realidade do mundo corporativo, apesar de ser baseado no esporte. Com a globalização e o modelo “just in time” a expansão virtual se tornou necessária; a partir da ultima década de 2000 houve um crescimento exponencial dos dados que já preocupavam os especialistas pela falta de espaço. Segundo estatísticas da IBM, em 2008 foram produzidos cerca de 2,5 quintilhões de bytes todos os dias e surpreendentemente 90% dos dados no mundo foram criados nos últimos dois anos, decorrente da adesão das grandes empresas à internet, como exemplo as redes sociais, dados dos GPS, dispositivos embutidos e móveis.
 
-# Comparativo entre o Big Data e o Data Warehouse
+# Data Lake versus Data Warehouse
 
-Conceitualmente, um Data Warehouse, é um conjunto de dados baseado em assuntos integrados, não voláteis, variáveis em relação ao tempo, e destinado a auxiliar em decisões de negócios. Diferentemente do Big Data que se baseia em grande volume de dados, voláteis ou não, com maior velocidade. E também em vez de criar um subconjunto de dados (tratados) para serem colocados no “data warehouse” e depois disponibilizados a partir de um número limitado de formas pré-determinadas para consulta e análise, o software de Big Data recolhe todos os dados que uma organização gera e permite que os administradores e analistas se preocupem em como usá-los mais tarde. Neste sentido são mais escaláveis do que os bancos de dados tradicionais e os “datas warehouses”.
+O Data Warehouse é um conjunto de dados baseado em assuntos integrados, não voláteis, variáveis em relação ao tempo, e destinado a auxiliar em decisões de negócios. Diferentemente do Data Lake que se baseia em um grande volume de dados, voláteis ou não, com maior velocidade. 
 
-Ou seja, eu arriscaria dizer que na sua grande totalidade os dados são estruturados e as soluções de data warehouse buscam entregar respostas para perguntas conhecidas. Enquanto que o Big Data, na sua grande totalidade os dados não estão estruturados e as soluções buscam entregar respostas para perguntas muitas vezes desconhecidas (business discovery).
+Todos os dados que uma organização gera, são coletados e armazenados em um Data Lake. Permitindo posteriormente, que os usuários se preocupem em como usá-los. Neste sentido, são mais escaláveis do que o “Data Warehouse.
+
+Os dados estruturados no Data Warehouse, buscam entregar respostas para perguntas conhecidas. Enquanto que no Data Lake, na sua grande totalidade, os dados não estão estruturados e buscam entregar respostas para perguntas muitas vezes desconhecidas (business discovery).
