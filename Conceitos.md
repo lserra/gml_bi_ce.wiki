@@ -1,7 +1,7 @@
 # Como dar poderes aos usuários
 
 O que isso quer dizer? 
-Quer dizer que, agora, os usuários também poderão tomar decisões. Decisões que antes estavam restrita somente a alta gerência. 
+Quer dizer que, agora, os usuários também poderão tomar decisões. 
 
 Mas, vamos pensar no seguinte: o quanto estes usuários serão eficientes em tomar decisões, se eles não possuírem os dados e as informações necessárias?
 
