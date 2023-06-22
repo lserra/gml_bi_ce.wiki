@@ -16,8 +16,13 @@ Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/)
 Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
 
 O **Dash Tool**, é uma ferramenta muito simples e fácil de usar, excelente para obter
-informações rápidas e gerar leads. Basta filtrar por UF, Município e Tamanho da
-Empresa. E todos os valores são atualizados automaticamente.
+informações rápidas e gerar leads. 
+
+A ferramenta apresenta as seguinte seções: about the data, filter by, data indicators, data aggregate, data distribution, data preview, data protection.
+
+A seção `About the data` esconde uma mensagem acerca dos dados, então para saber mais sobre os dados, basta clicar sobre a caixa e o texto irá se expandir. Para ocultar ou esconder o texto, basta clicar novamente sobre a caixa. 
+
+Basta filtrar por UF, Município e Tamanho da Empresa. E todos os valores são atualizados automaticamente.
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_1.png)
 
