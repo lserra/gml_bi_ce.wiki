@@ -21,7 +21,7 @@ Empresa. E todos os valores são atualizados automaticamente.
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_1.png)
 
-
+===================================================================================
 
 ![img_1.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_2.png)
 
