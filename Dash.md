@@ -19,12 +19,14 @@ O **Dash Tool**, é uma ferramenta muito simples e fácil de usar, excelente par
 informações rápidas e gerar leads. Basta filtrar por UF, Município e Tamanho da
 Empresa. E todos os valores são atualizados automaticamente.
 
-Além disso, você pode exportar/baixar os dados para um formato de arquivo CSV e
-salvá-los em seu próprio computador.
-
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_1.png)
 
+
+
 ![img_1.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_2.png)
+
+Além disso, você pode exportar/baixar os dados para um formato de arquivo CSV e
+salvá-los em seu próprio computador.
 
 ![img_2.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_3.png)
 
