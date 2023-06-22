@@ -18,11 +18,11 @@ Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500
 O **Dash Tool**, é uma ferramenta muito simples e fácil de usar, excelente para obter
 informações rápidas e gerar leads. 
 
-A ferramenta apresenta as seguinte seções: about the data, filter by, data indicators, data aggregate, data distribution, data preview, data protection.
+A ferramenta apresenta as seguintes seções: about the data, filter by, data indicators, data aggregate, data distribution, data preview, data protection.
 
-A seção `About the data` esconde uma mensagem acerca dos dados, então para saber mais sobre os dados, basta clicar sobre a caixa e o texto irá se expandir. Para ocultar ou esconder o texto, basta clicar novamente sobre a caixa. 
+- Seção `About the data` esconde uma mensagem sobre os dados. Então, para saber mais sobre os dados, basta clicar sobre a caixa e o texto irá aparecer. Para ocultar ou esconder o texto novamente, basta clicar novamente sobre a caixa. 
 
-Basta filtrar por UF, Município e Tamanho da Empresa. E todos os valores são atualizados automaticamente.
+- Seção `Filter by` é o ponto de partida da aplicação. Para aplicar um filtro, basta selecionar o valor de UF, Município e Tamanho da Empresa. A medida que os valores são selecionados, todos as outras informações são atualizadas automaticamente.
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_1.png)
 
