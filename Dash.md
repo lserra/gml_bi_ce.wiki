@@ -1,3 +1,44 @@
+# Sobre o Dash Tool
+
+Esta é uma ferramenta de análise de dados que pode ajudá-lo a obter mais leads, aumentar
+suas vendas e receita.
+
+É possível integrar os dados com nossas outras ferramentas, para melhorar o
+relacionamento com o cliente (CRM), ou melhorar a sua reputação ou ainda obter feedback.
+
+Esta ferramenta é de uso gratuito.
+
+# Como funciona?
+
+Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/) o banco de dados.
+
+Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
+
+O **Dash Tool**, é uma ferramenta muito simples e fácil de usar, excelente para obter
+informações rápidas e gerar leads. Basta filtrar por UF, Município e Tamanho da
+Empresa. E todos os valores são atualizados automaticamente.
+
+Além disso, você pode exportar/baixar os dados para um formato de arquivo CSV e
+salvá-los em seu próprio computador.
+
+![img.png](docs/images/img_1.png)
+
+![img_1.png](docs/images/img_2.png)
+
+![img_2.png](docs/images/img_3.png)
+
+# Limitações
+
+- Os dados disponibilizados é uma parte do banco de dados completo.
+- O banco de dados completo contém mais de 30 milhões de empresas.
+- Para usar este banco de dados completo, você precisa escolher
+  um [Plano](https://www.getmoreleads.com.br/plan/) e utilizar a nossa Solução Cloud.
+- Ou você pode [fazer contato](mailto:service@getmoreleads.com.br), para saber mais
+  sobre listas segmentadas que estejam mais adequado às suas necessidades.
+- Esta versão do aplicativo não foi criada ou testada para rodar no Windows, apenas em
+  Linux e Mac.
+- Para rodar no Windows recomendamos o uso do Docker.
+
 # Como usar o Dash Tool
 
 1-Após clonar o repositório e baixar o banco de dados, você precisa mover este banco de
