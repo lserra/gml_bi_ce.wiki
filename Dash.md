@@ -1,12 +1,13 @@
 # Sobre o Dash Tool
 
-Esta é uma ferramenta de análise de dados que pode ajudá-lo a obter mais leads, aumentar
-suas vendas e receita.
+Ferramenta de análise de dados, que permite filtrar e segmentar as empresas de acordo com as suas necessidades, para obter mais leads e como consequência aumentar as vendas e também a receita.
 
-É possível integrar os dados com nossas outras ferramentas, para melhorar o
-relacionamento com o cliente (CRM), ou melhorar a sua reputação ou ainda obter feedback.
+Um outro ponto positivo, é a possíbilidade de integrar os dados segmentados com as nossas outras ferramentas: 
+- CRM, para obter um melhor entendimento e aproveitamento do relacionamento com o seu Cliente
+- Reputation, para monitorar e acompanhar a imagem e a reputação da empresa e da marca junto ao mercado, consumidor e órgãos reguladores
+- Feedback, para coletar comentários e medir a satisfação dos seus clientes e consumidores em torno do seu produto/serviço
 
-Esta ferramenta é de uso gratuito.
+Esta é uma aplicação open-source e segue as regras de [licenciamento GNU](https://github.com/lserra/gml_bi_ce/blob/main/LICENSE).
 
 # Como funciona?
 
