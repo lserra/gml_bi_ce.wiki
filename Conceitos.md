@@ -41,11 +41,7 @@ Os dados estruturados no Data Warehouse, buscam entregar respostas para pergunta
 
 # GML Data Warehouse
 
-Para usar as ferramentas de análise e exploração de dados (GML BI Community Edition), é preciso [baixar](https://www.getmoreleads.com.br/download/) o banco de dados.
-
-Este banco de dados (Data Warehouse), é um conjunto de dados baseado no CNPJ das empresas (ativas e inativas) no Brasil, e são gerenciados pelo DuckDB.
-
-São aproximadamente 6M de empresas e o tamanho do arquivo é de aproximadamente 500MB. 
+Para usar as ferramentas de análise e exploração de dados (GML BI Community Edition), é preciso [baixar](https://www.getmoreleads.com.br/download/) o banco de dados. Este banco de dados (Data Warehouse), é um conjunto de dados baseado no CNPJ das empresas (ativas e inativas) no Brasil, e são gerenciados pelo DuckDB. São aproximadamente 6M de empresas e o tamanho do arquivo é de aproximadamente 500MB. 
 
 Esses dados foram limpos e enriquecidos e estão disponíveis para serem usados somente através destas ferramentas. Ambos são ferramentas analíticas, conhecidas como Web Analysis Tool (WAT), onde você pode executar no seu próprio computador sem a necessidade de adquirir licenças.
 
