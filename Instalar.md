@@ -1,4 +1,4 @@
-Para instalar o aplicativo você precisa ter o git instalado na sua máquina. ([Para saber mais sobre o Git](https://git-scm.com/))
+Para instalar o aplicativo você precisa ter o Git instalado na sua máquina. ([Para saber mais sobre o Git](https://git-scm.com/))
 
 Então, digite o comando abaixo para clonar o repositório do GitHub:
 
