@@ -1,6 +1,6 @@
 # Sobre o App
 
-Welcome to the GML BI Community Edition wiki!
+Benvindo a **GML BI Community Edition** wiki!
 
 Esta é uma ferramenta de análise de dados e inteligência de negócios (BI), de uso gratuito, que pode ajudá-lo a obter mais leads, aumentar suas vendas e receita.
 
