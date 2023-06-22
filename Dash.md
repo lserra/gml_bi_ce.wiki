@@ -24,7 +24,7 @@ A ferramenta apresenta as seguintes seções: about the data, filter by, data in
 
 - Seção `Filter by` é o ponto de partida da aplicação. Para aplicar um filtro, basta selecionar o valor de `UF`, `Município` e `Tamanho da Empresa`. A medida que os valores são selecionados, todos as outras informações são atualizadas automaticamente.
 
-- Seção `Data Indicators` é apresentado os indicadores de qunatidade de empresas encontradas de acordo com o filtro aplicado. O primeiro indicador `empresas` representa o total de empresas encontradas. O segundo indicador `empresas individual` representa a quantidade de empresas do tipo empresa individual. O terceiro indicador `empresas soc anônima` representa a quantidade de empresas do tipo sociedade anônima. O quarto indicador `empresas soc limitada` representa a quantidade de empresas do tipo sociedade limitada. A ideia destes indicadores é apresentar em números absolutos o potencial de leads, segmentado por UF, Município e Porte (Tamanho da Empresa).
+- Seção `Data Indicators` é apresentado os indicadores de quantidade de empresas encontradas. O primeiro indicador `empresas` representa o total de empresas. O segundo indicador `empresas individual` representa a quantidade de empresas do tipo empresa individual. O terceiro indicador `empresas soc anônima` representa a quantidade de empresas do tipo sociedade anônima. O quarto indicador `empresas soc limitada` representa a quantidade de empresas do tipo sociedade limitada. A ideia destes indicadores é apresentar em números absolutos o potencial de leads, segmentado por UF, Município e Porte (Tamanho da Empresa).
 
 As seções descritas acima podem ser visualizadas na figura abaixo:
 
