@@ -38,7 +38,7 @@ salvá-los em seu próprio computador.
   sobre listas segmentadas que estejam mais adequado às suas necessidades.
 - Esta versão do aplicativo não foi criada ou testada para rodar no Windows, apenas em
   Linux e Mac.
-- Para rodar no Windows recomendamos o uso do Docker.
+- Para rodar no Windows recomendamos o uso do Docker. ([Para saber mais sobre o Docker](https://docs.docker.com/get-docker/))
 
 # Como usar o Dash Tool
 
