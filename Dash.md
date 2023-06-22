@@ -22,7 +22,7 @@ A ferramenta apresenta as seguintes seções: about the data, filter by, data in
 
 - Seção `About the data` esconde uma mensagem sobre os dados. Então, para saber mais sobre os dados, basta clicar sobre a caixa e o texto irá aparecer. Para ocultar ou esconder o texto novamente, basta clicar novamente sobre a caixa. 
 
-- Seção `Filter by` é o ponto de partida da aplicação. Para aplicar um filtro, basta selecionar o valor de UF, Município e Tamanho da Empresa. A medida que os valores são selecionados, todos as outras informações são atualizadas automaticamente.
+- Seção `Filter by` é o ponto de partida da aplicação. Para aplicar um filtro, basta selecionar o valor de `UF`, `Município` e `Tamanho da Empresa`. A medida que os valores são selecionados, todos as outras informações são atualizadas automaticamente.
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_1.png)
 
