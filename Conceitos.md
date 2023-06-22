@@ -43,7 +43,7 @@ Os dados estruturados no Data Warehouse, buscam entregar respostas para pergunta
 
 Para usar as ferramentas de análise e exploração de dados GML BI Community Edition, antes é preciso [baixar](https://www.getmoreleads.com.br/download/) o banco de dados. Este banco de dados (Data Warehouse), é um conjunto de dados baseado no CNPJ das empresas (ativas e inativas) no Brasil. São aproximadamente 6M de empresas e o tamanho do arquivo é de aproximadamente 500MB. 
 
-Esses dados estão armazenados em um banco de dados OLAP, chamado DuckDB. E estão dados estão disponíveis para acesso e uso, somente através destas ferramentas.
+Esses dados estão armazenados em um banco de dados OLAP, chamado DuckDB. E estão disponíveis para acesso e uso, somente através destas ferramentas.
 
 O DuckDB é um sistema de gerenciamento de banco de dados SQL OLAP, que foi projetado para oferecer suporte a cargas de trabalho de consulta analítica, também conhecidas como processamento analítico online (OLAP). Essas cargas de trabalho são caracterizadas por consultas complexas e de execução relativamente longa que processam partes significativas do conjunto de dados armazenado, por exemplo: agregações em tabelas inteiras ou junções entre várias tabelas grandes. Espera-se que as alterações nos dados também sejam de grande escala, com várias linhas sendo anexadas ou grandes porções de tabelas sendo alteradas ou adicionadas ao mesmo tempo.
 
