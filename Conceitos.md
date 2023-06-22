@@ -1,4 +1,5 @@
 # Como dar poderes aos usuários
+
 O que isso quer dizer? 
 Quer dizer que, agora, os usuários também poderão tomar decisões. Decisões que antes estavam restrita somente a alta gerência. 
 
@@ -37,3 +38,21 @@ O Data Warehouse é um conjunto de dados baseado em assuntos integrados, não vo
 Todos os dados que uma organização gera, são coletados e armazenados em um Data Lake. Permitindo posteriormente, que os usuários se preocupem em como usá-los. Neste sentido, são mais escaláveis do que o Data Warehouse.
 
 Os dados estruturados no Data Warehouse, buscam entregar respostas para perguntas conhecidas. Enquanto que no Data Lake, na sua grande totalidade, os dados não estão estruturados e buscam entregar respostas para perguntas muitas vezes desconhecidas (business discovery).
+
+# GML Data Warehouse
+
+Para usar as ferramentas de análise e exploração de dados (GML BI Community Edition), é preciso [baixar](https://www.getmoreleads.com.br/download/) o banco de dados.
+
+Este banco de dados (Data Warehouse), é um conjunto de dados baseado no CNPJ das empresas (ativas e inativas) no Brasil, e são gerenciados pelo DuckDB.
+
+São aproximadamente 6M de empresas e o tamanho do arquivo é de aproximadamente 500MB. 
+
+Esses dados foram limpos e enriquecidos e estão disponíveis para serem usados somente através destas ferramentas. Ambos são ferramentas analíticas, conhecidas como Web Analysis Tool (WAT), onde você pode executar no seu próprio computador sem a necessidade de adquirir licenças.
+
+O DuckDB foi projetado para oferecer suporte a cargas de trabalho de consulta analítica, também conhecidas como processamento analítico online (OLAP). Essas cargas de trabalho são caracterizadas por consultas complexas e de execução relativamente longa que processam partes significativas do conjunto de dados armazenado, por exemplo, agregações em tabelas inteiras ou junções entre várias tabelas grandes. Espera-se que as alterações nos dados também sejam de grande escala, com várias linhas sendo anexadas ou grandes porções de tabelas sendo alteradas ou adicionadas ao mesmo tempo.
+
+Para oferecer suporte eficiente a essa carga de trabalho, é essencial reduzir a quantidade de ciclos de CPU gastos por valor individual. O estado da arte em gerenciamento de dados para conseguir isso são os mecanismos de execução de consultas vetorizadas ou just-in-time. O DuckDB contém um mecanismo de execução de consultas vetorizadas em colunas, onde as consultas ainda são interpretadas, mas um grande lote de valores (um “vetor”) é processado em uma operação. Isso reduz muito a sobrecarga presente em sistemas tradicionais, como PostgreSQL, MySQL ou SQLite, que processam cada linha sequencialmente. A execução de consulta vetorizada leva a um desempenho muito melhor em consultas OLAP.
+
+# GML Data Lake
+
+
