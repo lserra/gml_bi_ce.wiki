@@ -30,12 +30,21 @@ As seções descritas acima podem ser visualizadas na figura abaixo:
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_1.png)
 
-===================================================================================
+- Seção `Data Aggregate`
+- Seção `Data Distribution`
+
+As seções descritas acima podem ser visualizadas na figura abaixo:
 
 ![img_1.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_2.png)
 
+- Seção `Data Preview`
+
 Além disso, você pode exportar/baixar os dados para um formato de arquivo CSV e
 salvá-los em seu próprio computador.
+
+- Seção `Data Protection`
+
+As seções descritas acima podem ser visualizadas na figura abaixo:
 
 ![img_2.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_3.png)
 
