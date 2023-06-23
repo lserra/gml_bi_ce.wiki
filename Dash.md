@@ -30,7 +30,7 @@ As seções descritas acima podem ser visualizadas na figura abaixo:
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_1.png)
 
-- Seção `Data Aggregate` é apresentado os dados consolidados (Top 5) por bairro e atividade econômica (Cnae Fiscal). A ideia desta seção é responder as seguintes questões de negócio: a) quais são os principais bairros, b)quais são as principais atividades econômicas
+- Seção `Data Aggregate` é apresentado os dados consolidados (Top 5) por bairro e atividade econômica (Cnae Fiscal). A ideia desta seção é responder as seguintes questões de negócio: a) quais são os principais bairros, b)quais são as principais atividades econômicas.
 
 - Seção `Data Distribution` é apresentado gráficos que facilitam a análise e a interpreteção dos dados. A ideia desta seção é possível obter os seguintes insights: a) as empresas encontradas nenhuma possui filial, b) as empresas encontradas mais da metade não são optantes pelo MEI.
 Duas importantes análises para medir e avaliar o potencial e a qualidade dos leads com base nas empresas encontradas.
