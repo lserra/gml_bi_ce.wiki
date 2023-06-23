@@ -38,9 +38,7 @@ As seções descritas acima podem ser visualizadas na figura abaixo:
 
 ![img_1.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_2.png)
 
-- Seção `Data Preview`
-
-Além disso, você pode exportar/baixar os dados para um formato de arquivo CSV e
+- Seção `Data Preview` é apresentado uma lista de dados com todas as colunas existentes no banco de dados. Esta lista de dados é um preview das 10 primeiras empresas encontradas. [Para saber mais sobre a descrição dos dados disponíveis](https://github.com/lserra/gml_bi_ce/blob/main/data/input/README.md). Além disso, você pode exportar/baixar os dados para um formato de arquivo CSV e
 salvá-los em seu próprio computador.
 
 - Seção `Data Protection` esconde uma mensagem sobre a lei de proteção dos dados (LGPD). Então, para saber mais sobre a Lei Geral de Proteção do Dados, basta clicar sobre a caixa e o texto (abaixo) irá aparecer. Para ocultar ou esconder o texto novamente, basta clicar novamente sobre a caixa. 
