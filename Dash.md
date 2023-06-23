@@ -187,3 +187,5 @@ internet. Também é possível acessar a aplicação usando o seguinte endereço
 
 6-Para entrar na aplicação, use as seguintes credenciais (user/password):
 `admin`/`admin`.
+
+![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_7.png)
