@@ -32,7 +32,7 @@ As seções descritas acima podem ser visualizadas na figura abaixo:
 
 - Seção `Data Aggregate` é apresentado os dados consolidados (Top 5) por bairro e atividade econômica (Cnae Fiscal). A ideia desta seção é identificar: a) quais são os principais bairros, b) quais são as principais atividades econômicas.
 
-- Seção `Data Distribution` é apresentado gráficos que facilitam a análise e a interpreteção dos dados. A ideia desta seção é entender como as empresas encontradas estão distribuídas em termos de estrutura e MEI: a) qual a proporção de empresas que possui 1 ou mais filiais, b) qual a proporção de empresas que são optantes pelo MEI. Duas importantes análises para medir e avaliar o potencial e a qualidade do funil dos seus leads.
+- Seção `Data Distribution` é apresentado gráficos que facilitam a análise e a interpreteção dos dados. A ideia desta seção é entender como as empresas encontradas estão distribuídas em termos de estrutura e opção pelo mei: a) qual a proporção de empresas que possui 1 ou mais filiais, b) qual a proporção de empresas que são optantes pelo MEI. Duas importantes análises para medir e avaliar o potencial e a qualidade do funil dos seus leads.
 
 As seções descritas acima podem ser visualizadas na figura abaixo:
 
