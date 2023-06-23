@@ -139,7 +139,6 @@ dash
 
 4-Neste momento é possível escolher qual ferramenta usar. Se você deseja usar a
 ferramenta para obter informação rápida e gerar leads, então digite `dash`.
-Se você deseja usar a ferramenta de exploração de dados, então digite `eda`.
 
 ```text
 ==================================================================================
