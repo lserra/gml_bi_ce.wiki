@@ -8,4 +8,4 @@ Esta é uma aplicação open-source e segue as regras de [licenciamento GNU](htt
 
 # Limitações
 
-# Como usar o Dash Tool
+# Como usar o Eda Tool
