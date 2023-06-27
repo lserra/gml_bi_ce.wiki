@@ -139,3 +139,5 @@ acessar a aplicação será fornecido.
 internet.
 
 **NOTA**: para acessar e usar esta ferramenta, não é necessário o uso de credenciais.
+
+![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_4.png)
