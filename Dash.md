@@ -46,7 +46,7 @@ As seções descritas acima podem ser visualizadas na figura abaixo:
 >> Os dados apresentados, são dados **NÃO SENSÍVEIS** e de **ORIGEM PÚBLICA**, e não 
 requerem autorização prévia para exibição conforme
 [Decreto nº 8.777/2016](http://www.planalto.gov.br/CCIVIL_03/_Ato2015-2018/2016/Decreto/D8777.htm),
-que Institui a **Política de Dados Abertos** e pela 
+que institui a **Política de Dados Abertos** e pela 
 [Lei nº 12.527/2011](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm),
 que regulamenta a **Garantia de acesso a Informações** previsto na Constituição Federal.
 Apesar da legalidade, respeitamos aqueles que expressam ativamente seu desejo em ocultar 
