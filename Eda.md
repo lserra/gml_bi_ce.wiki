@@ -10,7 +10,7 @@ Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/)
 
 Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
 
-O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para fazer análise exploratória de dados, com alguns poucos cliques do mouse e gerar insights de negócios valiosos.
+O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para visuzalizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
 
 A ferramenta possui, na parte superior, uma barra de menu principal com as seguintes opções: Actions, Visualize, Highlight e Settings.
 Esta barra de menu principal, geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
@@ -21,8 +21,16 @@ Uma outra possibilidade de visualizar e usar o menu, é através do ribbon menu:
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/ce36ced7-e895-47d0-ac9f-83147fb82e7c)
 
+Como funciona este ribbon menu? 
+As informações no canto superior direito fornecem as dimensões da grade de visualização e exploração dos dados, conforme abaixo:
 
-Logo abaixo a barra de manus, temos o painel de visualização e exploração dos dados.
+- no centro temos o que chamamos de menu suspenso,
+- no canto inferior esquerdo temos a contagem de linhas e
+- no canto superior direito temos a contagem de colunas
+
+E, lembrando que, passando o mouse na parte superior do navegador (sobre o nome das colunas), exibirá os itens do menu principal que são semelhantes aos do ribbon menu que acabamos de conhecer. Para sair ou ocultar o menu suspenso do ribbon menu, basta clicar em qualquer lugar da grade de visualização e exploração dos dados.
+
+Logo abaixo a barra de manus, temos a grade de visualização e exploração dos dados.
 
 Cada menu possui um conjunto de funcionalidades. Vamos conhecer as principais funcionalidades:
 
