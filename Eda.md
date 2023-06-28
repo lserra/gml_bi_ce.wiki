@@ -12,10 +12,15 @@ Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500
 
 O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para fazer análise exploratória de dados, com alguns poucos cliques do mouse e gerar insights de negócios valiosos.
 
-A ferramenta possui, na parte superior, uma barra de menu principal com as seguintes opções: Actions, Visualize, Highlight, and Settings.
+A ferramenta possui, na parte superior, uma barra de menu principal com as seguintes opções: Actions, Visualize, Highlight e Settings.
 Esta barra de menu principal, geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_4.png)
+
+Uma outra possibilidade de visualizar e usar o menu, é através do ribbon menu:
+
+![image](https://github.com/lserra/gml_bi_ce/blob/mian/docs/images/img_8.png)
+
 
 Logo abaixo a barra de manus, temos o painel de visualização e exploração dos dados.
 
