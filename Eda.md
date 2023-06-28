@@ -12,9 +12,8 @@ Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500
 
 O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para fazer análise exploratória de dados, com alguns poucos cliques do mouse.
 
-A ferramenta apresenta as seguintes características e funcionalidades:
-
-- 
+A ferramenta apresenta os seguintes menus: Actions, Visualize, Highlight, and Settings
+Cada menu possui um conjunto de funcionalidades. Vamos conhecer as principais funcionalidades.
 
 # Limitações
 
