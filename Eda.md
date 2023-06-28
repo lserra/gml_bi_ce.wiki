@@ -48,7 +48,7 @@ Agora, vamos conhecer algumas das funcionalidades disponíveis no ribbon menu.
 
 ### Redimensionando as colunas
 
-Atualmente, existem duas maneiras de redimensionar as colunas. 
+Atualmente, existem duas maneiras de redimensionar as colunas: 
 
 1- Arrastando a borda direita da célula do cabeçalho da coluna e
 
