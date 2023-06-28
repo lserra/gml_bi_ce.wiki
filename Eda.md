@@ -38,8 +38,14 @@ As informações do canto superior direito fornecem as dimensões da grade de vi
 
 E, lembrando que, passando o mouse na parte superior do navegador (sobre o nome das colunas), exibirá os itens do menu principal que são semelhantes aos do ribbon menu que acabamos de conhecer. Para sair ou ocultar o menu suspenso do ribbon menu, basta clicar em qualquer lugar da grade de visualização e exploração dos dados.
 
-Agora, vamos conhecer as algumas funcionalidades do ribbon menu.
+Agora, vamos conhecer algumas funcionalidades do ribbon menu.
 
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/51a9bb65-ad37-4f62-ab91-b69e6f7192e5)
+
+Atualmente, existem duas maneiras de redimensionar as colunas. 
+
+1- Arrastando a borda direita da célula do cabeçalho da coluna
+2- Alterar a propriedade "Maximum Column Width" no ribbon menu
 
 
 # Limitações
