@@ -54,6 +54,17 @@ Atualmente, existem duas maneiras de redimensionar as colunas.
 
 2- Alterando o valor da propriedade "Maximum Column Width" em menu principal -> `Settings`
 
+### Copiar e Colar valores
+
+1- Shift + Clique em uma célula
+2- Shift + Clique em outra célula (isso acionará um pop-up)
+3- Quando o popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção
+4- Para confirmar clique em `Yes`
+5- Vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
+
+**Obs.:** Você também pode colar estes valores em um editor de texto padrão e o que resta são dados delimitados por tabulações
+
+
 
 # Limitações
 
