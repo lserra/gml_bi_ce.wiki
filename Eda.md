@@ -56,11 +56,18 @@ Atualmente, existem duas maneiras de redimensionar as colunas.
 
 ### Copiar e Colar valores
 
-1- Shift + Clique em uma célula
-2- Shift + Clique em outra célula (isso acionará um pop-up)
-3- Quando o popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção
-4- Para confirmar clique em `Yes`
-5- Vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/4bc1bb90-38b1-4bf5-a081-0ca9028d5bc4)
+
+1- Para fazer a seleção das células, basta pressionar a tecla Shift + Clique em uma célula e depois mantendo pressionada 
+a tecla Shift + Clique em outra célula e isso acionará uma janela pop-up.
+
+2- Quando este popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção
+
+3- Para confirmar clique em `Yes`
+
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/d48235aa-74a5-4f4b-a871-a41c86bf9402)
+
+4- Vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
 
 **Obs.:** Você também pode colar estes valores em um editor de texto padrão e o que resta são dados delimitados por tabulações
 
