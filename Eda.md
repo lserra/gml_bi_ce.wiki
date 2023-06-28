@@ -12,24 +12,29 @@ Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500
 
 O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para visuzalizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
 
-A ferramenta está dividida em menu principal, menu suspenso e a grade de visualização e exploração de dados. A barra de menu principal fica localizado no topo da página acima do nome das colunas e geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
+A ferramenta está dividida em _menu principal_, _menu suspenso_ e a _grade de visualização e exploração de dados_. A barra de menu principal fica localizado no topo da página acima do nome das colunas e geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_4.png)
 
-E, logo abaixo da barra de menu principal, temos a grade de visualização e exploração dos dados.
+E, logo abaixo do menu principal, temos a grade de visualização e exploração dos dados.
 
-Na barra de menu principal que encontramos no topo da página, existem seguintes funcionalidades: Actions, Visualize, Highlight e Settings
+Na barra de menu principal que encontramos no topo da página, as seguintes funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
 
-Uma outra possibilidade de visualizar e usar este menu, é através do ribbon menu:
+Uma outra possibilidade de obter estas mesmas funcionalidades, é através do `ribbon` menu:
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/ce36ced7-e895-47d0-ac9f-83147fb82e7c)
 
 Como funciona este ribbon menu? 
-As informações no canto superior direito fornecem as dimensões da grade de visualização e exploração dos dados, conforme abaixo:
+
+Para ativar o menu suspenso do ribbon menu, basta clicar no botão que aparece no centro em forma de triângulo ou seta.
+
+O que é cada informação que aparece no ribbon menu? 
+
+As informações do canto superior direito fornecem as dimensões da grade de visualização e exploração dos dados, conforme abaixo:
 
 - no centro temos o que chamamos de menu suspenso,
-- no canto inferior esquerdo temos a contagem de linhas e
-- no canto superior direito temos a contagem de colunas
+- no canto inferior esquerdo temos a contagem total de linhas e
+- no canto superior direito temos a contagem total de colunas
 
 E, lembrando que, passando o mouse na parte superior do navegador (sobre o nome das colunas), exibirá os itens do menu principal que são semelhantes aos do ribbon menu que acabamos de conhecer. Para sair ou ocultar o menu suspenso do ribbon menu, basta clicar em qualquer lugar da grade de visualização e exploração dos dados.
 
