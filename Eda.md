@@ -12,6 +12,8 @@ Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500
 
 O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para visuzalizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
 
+### Conhecendo a ferramenta
+
 A ferramenta está dividida em _menu principal_, _menu suspenso_ e a _grade de visualização e exploração de dados_. A barra de menu principal fica localizado no topo da página acima do nome das colunas e geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_4.png)
@@ -19,6 +21,8 @@ A ferramenta está dividida em _menu principal_, _menu suspenso_ e a _grade de v
 E, logo abaixo do menu principal, temos a grade de visualização e exploração dos dados.
 
 Na barra de menu principal que encontramos no topo da página, as seguintes funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
+
+### Conhecendo as funcionalidades da ferramenta
 
 Uma outra possibilidade de obter estas mesmas funcionalidades, é através do `ribbon` menu:
 
@@ -41,6 +45,8 @@ E, lembrando que, passando o mouse na parte superior do navegador (sobre o nome 
 Agora, vamos conhecer algumas das funcionalidades disponíveis no ribbon menu.
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/51a9bb65-ad37-4f62-ab91-b69e6f7192e5)
+
+### Redimensionando as colunas
 
 Atualmente, existem duas maneiras de redimensionar as colunas. 
 
