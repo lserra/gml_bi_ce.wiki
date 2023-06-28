@@ -63,9 +63,9 @@ a tecla Shift + Clique em outra célula e isso acionará uma janela pop-up (ver 
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/d48235aa-74a5-4f4b-a871-a41c86bf9402)
 
-2- Quando este popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção
+2- Quando este popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção "Include Headers"
 
-3- Para confirmar clique em `Yes`
+3- Para confirmar a operação clique no botão `Yes`
 
 4- Vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
 
