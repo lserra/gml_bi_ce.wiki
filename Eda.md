@@ -19,7 +19,7 @@ Esta barra de menu principal, geralmente fica oculta. Para ativá-la, basta pass
 
 Uma outra possibilidade de visualizar e usar o menu, é através do ribbon menu:
 
-![image](https://github.com/lserra/gml_bi_ce/blob/mian/docs/images/img_8.png)
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/ce36ced7-e895-47d0-ac9f-83147fb82e7c)
 
 
 Logo abaixo a barra de manus, temos o painel de visualização e exploração dos dados.
