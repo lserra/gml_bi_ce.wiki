@@ -12,12 +12,15 @@ Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500
 
 O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para visuzalizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
 
-A ferramenta possui, na parte superior, uma barra de menu principal com as seguintes opções: Actions, Visualize, Highlight e Settings.
-Esta barra de menu principal, geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
+A ferramenta está dividida em menu principal, menu suspenso e a grade de visualização e exploração de dados. A barra de menu principal fica localizado no topo da página acima do nome das colunas e geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
 
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_4.png)
 
-Uma outra possibilidade de visualizar e usar o menu, é através do ribbon menu:
+E, logo abaixo da barra de menu principal, temos a grade de visualização e exploração dos dados.
+
+Na barra de menu principal que encontramos no topo da página, existem seguintes funcionalidades: Actions, Visualize, Highlight e Settings
+
+Uma outra possibilidade de visualizar e usar este menu, é através do ribbon menu:
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/ce36ced7-e895-47d0-ac9f-83147fb82e7c)
 
@@ -30,9 +33,9 @@ As informações no canto superior direito fornecem as dimensões da grade de vi
 
 E, lembrando que, passando o mouse na parte superior do navegador (sobre o nome das colunas), exibirá os itens do menu principal que são semelhantes aos do ribbon menu que acabamos de conhecer. Para sair ou ocultar o menu suspenso do ribbon menu, basta clicar em qualquer lugar da grade de visualização e exploração dos dados.
 
-Logo abaixo a barra de manus, temos a grade de visualização e exploração dos dados.
+Agora, vamos conhecer as algumas funcionalidades do ribbon menu.
 
-Cada menu possui um conjunto de funcionalidades. Vamos conhecer as principais funcionalidades:
+
 
 # Limitações
 
