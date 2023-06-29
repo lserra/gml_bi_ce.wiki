@@ -20,7 +20,12 @@ A ferramenta está dividida em _menu principal_, _menu suspenso_ e a _grade de v
 
 E, logo abaixo do menu principal, temos a grade de visualização e exploração dos dados.
 
-Na barra de menu principal que encontramos no topo da página, as seguintes funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
+Na barra de menu principal que encontramos no topo da página, os seguintes grupos de funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
+
+* `Actions`: 
+* `Visualize`: 
+* `Highlight`: 
+* `Settings`:
 
 ### Conhecendo as funcionalidades da ferramenta
 
