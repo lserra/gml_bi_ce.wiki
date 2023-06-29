@@ -36,9 +36,9 @@ O que é cada informação que aparece no ribbon menu?
 
 As informações do canto superior direito fornecem as dimensões da grade de visualização e exploração dos dados, conforme abaixo:
 
-- no centro temos o que chamamos de menu suspenso,
-- no canto inferior esquerdo temos a contagem total de linhas e
-- no canto superior direito temos a contagem total de colunas
+* no centro temos o que chamamos de menu suspenso,
+* no canto inferior esquerdo temos a contagem total de linhas e
+* no canto superior direito temos a contagem total de colunas
 
 E, lembrando que, passando o mouse na parte superior do navegador (sobre o nome das colunas), exibirá os itens do menu principal que são semelhantes aos do ribbon menu que acabamos de conhecer. Para sair ou ocultar o menu suspenso do ribbon menu, basta clicar em qualquer lugar da grade de visualização e exploração dos dados.
 
@@ -50,28 +50,35 @@ Agora, vamos conhecer algumas das funcionalidades disponíveis no ribbon menu.
 
 Atualmente, existem duas maneiras de redimensionar as colunas: 
 
-1- Arrastando a borda direita da célula do cabeçalho da coluna e
-
-2- Alterando o valor da propriedade "Maximum Column Width" em menu principal -> `Settings`
+* Arrastando a borda direita da célula do cabeçalho da coluna e
+* Alterando o valor da propriedade "Maximum Column Width" em menu principal -> `Settings`
 
 ### Copiar e Colar valores
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/4bc1bb90-38b1-4bf5-a081-0ca9028d5bc4)
 
-1- Para fazer a seleção das células, basta pressionar a tecla Shift + Clique em uma célula e depois mantendo pressionada 
+1. Para fazer a seleção das células, basta pressionar a tecla Shift + Clique em uma célula e depois mantendo pressionada 
 a tecla Shift + Clique em outra célula e isso acionará uma janela pop-up (ver imagem abaixo).
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/d48235aa-74a5-4f4b-a871-a41c86bf9402)
 
-2- Quando este popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção "Include Headers"
+2. Quando este popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção "Include Headers"
 
-3- Para confirmar a operação clique no botão `Yes`
+3. Para confirmar a operação clique no botão `Yes`
 
-4- Vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
+4. Vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
 
 **Obs.:** Você também pode colar estes valores em um editor de texto padrão e o que resta são dados delimitados por tabulações
 
+### Outras funcionalidades
 
+1. Describe: Visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
+2. Outlier Detection: Ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
+3. Summarize Data: Esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados atualmente. As operações atualmente disponíveis são:
+
+* **Agregação**: consolide dados executando diferentes agregações em colunas por um índice específico.
+* **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
+* **Transpor**: transponha seus dados em um índice (tenha cuidado, os quadros de dados podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
 
 # Limitações
 
