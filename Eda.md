@@ -22,12 +22,10 @@ E, logo abaixo do menu principal, temos a grade de visualização e exploração
 
 Na barra de menu principal que encontramos no topo da página, os seguintes grupos de funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
 
-* `Actions`: 
-* `Visualize`: 
-* `Highlight`: 
-* `Settings`:
-
-### Conhecendo as funcionalidades da ferramenta
+* Actions: 
+* Visualize: 
+* Highlight: 
+* Settings:
 
 Uma outra possibilidade de obter estas mesmas funcionalidades, é através do `ribbon` menu:
 
