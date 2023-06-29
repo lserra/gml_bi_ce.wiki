@@ -72,13 +72,13 @@ a tecla Shift + Clique em outra célula e isso acionará uma janela pop-up (ver 
 
 ### Outras funcionalidades
 
-1. Describe: Visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
-2. Outlier Detection: Ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
-3. Summarize Data: Esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados atualmente. As operações atualmente disponíveis são:
+1. Describe: visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
+2. Outlier Detection: ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
+3. Summarize Data: esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados atualmente. As operações atualmente disponíveis são:
 
 * **Agregação**: consolide dados executando diferentes agregações em colunas por um índice específico.
 * **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
-* **Transpor**: transponha seus dados em um índice (tenha cuidado, os quadros de dados podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
+* **Transpor**: transponha seus dados em um índice (mas, tenha cuidado, pois os dataframes podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
 
 # Limitações
 
