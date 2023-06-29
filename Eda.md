@@ -71,7 +71,7 @@ a tecla Shift + Clique em outra célula e isso acionará uma janela pop-up (ver 
 
 **Obs.:** Você também pode colar estes valores em um editor de texto padrão e o que resta são dados delimitados por tabulações
 
-### Outras funcionalidades
+# Outras funcionalidades
 
 1. Describe: visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
 2. Outlier Detection: ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
