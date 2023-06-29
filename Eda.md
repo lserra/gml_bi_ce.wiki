@@ -46,6 +46,7 @@ Agora, vamos conhecer algumas das funcionalidades disponíveis no ribbon menu.
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/51a9bb65-ad37-4f62-ab91-b69e6f7192e5)
 
+# Operações básicas
 ### Redimensionando as colunas
 
 Atualmente, existem duas maneiras de redimensionar as colunas: 
