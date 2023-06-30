@@ -100,6 +100,10 @@ Segue uma visão geral das outras funcionalidades disponíveis na ferramenta, pa
     * **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
     * **Transpor**: transponha seus dados em um índice (mas, tenha cuidado, pois os dataframes podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
 
+4. **Correlations**: apresenta uma matriz de correlação Pearson de todas as colunas numéricas em relação a todas as outras colunas numéricas.
+5. **Missing Analysis**: é posível através de gráficos analisar a presença de dados ausentes (missing data) em seu conjunto de dados.
+6. **Duplicates**: remover colunas/valores duplicados, bem como extrair dados duplicados em instâncias separadas.
+
 **IMPORTANTE:** Interessado em levar as suas habilidades de Análise e Exploração de Dados (EDA) para o próximo nível? 
 
 Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para iniciantes e especialistas, o livro digital (e-book) _The EDA Guide_ é uma referência abrangente que tem tudo o que você precisa para começar e dominar esta técnica para garantir a qualidade dos dados e gerar insights de negócios através dos dados. Então, faça o [download](https://www.getmoreleads.com.br/download/ebook) do livro digital (e-book).
