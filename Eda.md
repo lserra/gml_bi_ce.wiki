@@ -57,9 +57,10 @@ Atualmente, existem duas maneiras de redimensionar as colunas:
 * Alterando o valor da propriedade "Maximum Column Width" em menu principal -> `Settings`
 
 ### Copiar e Colar valores
+
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/4bc1bb90-38b1-4bf5-a081-0ca9028d5bc4)
-1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada 
-a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver imagem abaixo).
+
+1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver imagem abaixo).
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/d48235aa-74a5-4f4b-a871-a41c86bf9402)
 
