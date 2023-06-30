@@ -59,8 +59,8 @@ Atualmente, existem duas maneiras de redimensionar as colunas:
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/4bc1bb90-38b1-4bf5-a081-0ca9028d5bc4)
 
-1. Para fazer a seleção das células, basta pressionar a tecla Shift + Clique em uma célula e depois mantendo pressionada 
-a tecla Shift + Clique em outra célula e isso acionará uma janela pop-up (ver imagem abaixo).
+1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada 
+a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver imagem abaixo).
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/d48235aa-74a5-4f4b-a871-a41c86bf9402)
 
@@ -68,9 +68,9 @@ a tecla Shift + Clique em outra célula e isso acionará uma janela pop-up (ver 
 
 3. Para confirmar a operação clique no botão `Yes`
 
-4. Vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
+4. Então, vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
 
-**Obs.:** Você também pode colar estes valores em um editor de texto padrão e o que resta são dados delimitados por tabulações
+**Obs.:** Você também pode colar estes valores em um editor de texto padrão, e os dados serão delimitados por tabulações automaticamente.
 
 # Outras funcionalidades
 
