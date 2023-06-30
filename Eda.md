@@ -92,13 +92,13 @@ Para finalizar a aplicação, basta selecionar a opção "Shutdown", no ribbon m
 
 Segue uma visão geral das outras funcionalidades disponíveis na ferramenta, para realizar operações com os dados. 
 
-1. **Describe**: visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
-2. **Outlier Detection**: ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
-3. **Summarize Data**: esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados atualmente. As operações atualmente disponíveis são:
+1. **Describe**: permite visualizar todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
+2. **Outlier Detection**: possibilita visualizar colunas inteiras e flutuantes através da janela pop-up "Describe", onde você verá no canto inferior direito uma alternância para valores únicos e valores discrepantes.
+3. **Summarize Data**: esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados. As operações disponíveis são:
 
-    * **Agregação**: consolide dados executando diferentes agregações em colunas por um índice específico.
-    * **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
-    * **Transpor**: transponha seus dados em um índice (mas, tenha cuidado, pois os dataframes podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
+    * **Agregação**: usado para consolidar os dados executando diferentes agregações em colunas por um índice específico.
+    * **Pivot**: usado para inverter a forma como os dados são visualizados na tabela, o que está na linha passa a ser coluna e vice-versa.
+    * **Transpor**: usado para transpor seus dados em um índice.
 
 4. **Correlations**: apresenta uma matriz de correlação Pearson de todas as colunas numéricas em relação a todas as outras colunas numéricas.
 5. **Missing Analysis**: é posível através de gráficos analisar a presença de dados ausentes (missing data) em seu conjunto de dados.
