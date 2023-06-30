@@ -103,6 +103,9 @@ Segue uma visão geral das outras funcionalidades disponíveis na ferramenta, pa
 4. **Correlations**: apresenta uma matriz de correlação Pearson de todas as colunas numéricas em relação a todas as outras colunas numéricas.
 5. **Missing Analysis**: é posível através de gráficos analisar a presença de dados ausentes (missing data) em seu conjunto de dados.
 6. **Duplicates**: remover colunas/valores duplicados, bem como extrair dados duplicados em instâncias separadas.
+7. **Charts**: criar gráficos personalizados com base em seus dados, como por exeplo: line, bar, stacked, pie, heat map, etc.
+
+Estas são algumas das funcionalidades existentes e que estão disponíveis na ferramenta, para ajudar você na busca contínua de melhoraria da qualidade dos dados e também a impulsionar as suas análises e obter ótimos insights.
 
 **IMPORTANTE:** Interessado em levar as suas habilidades de Análise e Exploração de Dados (EDA) para o próximo nível? 
 
