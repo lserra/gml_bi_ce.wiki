@@ -72,6 +72,12 @@ a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver im
 
 **Obs.:** Você também pode colar estes valores em um editor de texto padrão, e os dados serão delimitados por tabulações automaticamente.
 
+### Exportar dados
+
+Aqui também é possível exportar/baixar os dados para um formato de arquivo CSV e salvá-los em seu próprio computador. Para isso, basta selecionar a opção "Export CSV" no ribbon menu.
+
+
+
 # Outras funcionalidades
 
 1. Describe: visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
