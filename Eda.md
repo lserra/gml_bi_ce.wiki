@@ -48,7 +48,7 @@ Abaixo encontramos toas as funcionalidades disponíveis no ribbon menu.
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/51a9bb65-ad37-4f62-ab91-b69e6f7192e5)
 
 # Operações básicas
-### Redimensionando as colunas
+### Redimensionar as colunas
 
 Atualmente, existem duas maneiras de redimensionar as colunas: 
 
@@ -74,8 +74,11 @@ a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver im
 
 ### Exportar dados
 
-Aqui também é possível exportar/baixar os dados para um formato de arquivo CSV e salvá-los em seu próprio computador. Para isso, basta selecionar a opção "Export CSV" no ribbon menu.
+Para exportar/baixar os dados para um formato de arquivo CSV e salvá-los em seu próprio computador, basta selecionar a opção "Export CSV" no ribbon menu.
 
+### Alterar o tema (claro ou escuro)
+
+Para mudar a aparência da ferramenta para o modo claro ou escuro, basta selecionar a opção "Theme Light" (modo claro) ou "Theme Dark" (modo escuro), no ribbon menu.
 
 
 # Outras funcionalidades
