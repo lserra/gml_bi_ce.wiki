@@ -15,9 +15,7 @@ O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para vis
 ### Conhecendo a ferramenta
 
 A ferramenta está dividida em _menu principal_, _menu suspenso_ e a _grade de visualização e exploração de dados_. A barra de menu principal fica localizado no topo da página acima do nome das colunas e geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
-
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_4.png)
-
 E, logo abaixo do menu principal, temos a grade de visualização e exploração dos dados.
 
 Na barra de menu principal que encontramos no topo da página, os seguintes grupos de funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
