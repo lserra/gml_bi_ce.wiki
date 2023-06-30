@@ -37,8 +37,6 @@ Para ativar o menu suspenso do ribbon menu, basta clicar no botão que aparece n
 
 O que é cada informação que aparece no ribbon menu? 
 
-As informações do canto superior direito fornecem as dimensões da grade de visualização e exploração dos dados, conforme abaixo:
-
 * no centro temos o que chamamos de menu suspenso,
 * no canto inferior esquerdo temos a contagem total de linhas e
 * no canto superior direito temos a contagem total de colunas
