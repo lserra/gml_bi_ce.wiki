@@ -54,7 +54,7 @@ Abaixo encontramos todas as funcionalidades disponíveis no ribbon menu.
 Há duas maneiras de redimensionar as colunas: 
 
 * Arrastando a borda direita da célula do cabeçalho da coluna e
-* Alterando o valor da propriedade "Maximum Column Width" em menu principal -> `Settings`
+* Alterando o valor da propriedade "Maximum Column Width" em `Settings` do menu principal.
 
 ### Copiar e Colar valores
 
