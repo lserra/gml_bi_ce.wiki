@@ -76,7 +76,7 @@ Há duas maneiras de redimensionar as colunas:
 
 Para exportar/baixar os dados para um formato de arquivo CSV e salvá-los em seu próprio computador, basta selecionar a opção "Export CSV" no ribbon menu.
 
-### Alterar tema/aparência (claro ou escuro)
+### Alterar tema
 
 Para mudar a aparência da ferramenta para o modo claro ou escuro, basta selecionar a opção "Theme Light" (modo claro) ou "Theme Dark" (modo escuro), no ribbon menu.
 
