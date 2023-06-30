@@ -90,15 +90,15 @@ Para finalizar a aplicação, basta selecionar a opção "Shutdown", no ribbon m
 
 # Outras funcionalidades
 
-Segue uma visão geral das funcionalidades disponíveis na ferramenta, para operações com os dados. 
+Segue uma visão geral das outras funcionalidades disponíveis na ferramenta, para realizar operações com os dados. 
 
-1. Describe: visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
-2. Outlier Detection: ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
-3. Summarize Data: esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados atualmente. As operações atualmente disponíveis são:
+1. **Describe**: visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
+2. **Outlier Detection**: ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
+3. **Summarize Data**: esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados atualmente. As operações atualmente disponíveis são:
 
-* **Agregação**: consolide dados executando diferentes agregações em colunas por um índice específico.
-* **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
-* **Transpor**: transponha seus dados em um índice (mas, tenha cuidado, pois os dataframes podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
+    * **Agregação**: consolide dados executando diferentes agregações em colunas por um índice específico.
+    * **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
+    * **Transpor**: transponha seus dados em um índice (mas, tenha cuidado, pois os dataframes podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
 
 **IMPORTANTE:** Interessado em levar as suas habilidades de Análise e Exploração de Dados para o próximo nível? Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para iniciantes e especialistas, o livro digital (e-book) _The EDA Guide_ é uma referência abrangente que tem tudo o que você precisa para começar e dominar esta técnica para garantir a qualidade dos dados e gerar insights de negócios através dos dados. Então, faça o [download](https://www.getmoreleads.com.br/download/ebook) do livro digital (e-book).
 
