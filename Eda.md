@@ -71,7 +71,7 @@ a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver im
 
 4. Então, vá para sua pasta de trabalho do Excel e execute o comando `Ctrl + V`, ou com o botão direito do mouse, escolha a opção "Colar" 
 
-**Obs.:** Você também pode colar estes valores em um editor de texto padrão, e os dados serão delimitados por tabulações automaticamente.
+**NOTA:** Você também pode colar estes valores em um editor de texto padrão, e os dados serão delimitados por tabulações automaticamente.
 
 ### Exportar dados
 
@@ -101,7 +101,7 @@ Segue uma visão geral das funcionalidades disponíveis na ferramenta, para oper
 * **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
 * **Transpor**: transponha seus dados em um índice (mas, tenha cuidado, pois os dataframes podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
 
-**NOTA:** Interessado em aumentar as suas habilidades de Análise e Exploração de Dados para o próximo nível? Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para iniciantes e especialistas, o livro digital (e-book) The EDA Guide é uma referência abrangente que tem tudo o que você precisa para começar e dominar esta técnica para garantir a qualidade dos dados e gerar insights de negócios através dos dados. Então, faça o [download](https://www.getmoreleads.com.br/download/ebook) do livro digital (e-book).
+**IMPORTANTE:** Interessado em aumentar as suas habilidades de Análise e Exploração de Dados para o próximo nível? Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para iniciantes e especialistas, o livro digital (e-book) The EDA Guide é uma referência abrangente que tem tudo o que você precisa para começar e dominar esta técnica para garantir a qualidade dos dados e gerar insights de negócios através dos dados. Então, faça o [download](https://www.getmoreleads.com.br/download/ebook) do livro digital (e-book).
 
 # Limitações
 
