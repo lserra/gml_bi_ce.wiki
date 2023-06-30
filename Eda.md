@@ -15,7 +15,9 @@ O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para vis
 ### Conhecendo a ferramenta
 
 A ferramenta está dividida em _menu principal_, _menu suspenso_ e a _grade de visualização e exploração de dados_. A barra de menu principal fica localizado no topo da página acima do nome das colunas e geralmente fica oculta. Para ativá-la, basta passar o mouse sobre o nome das colunas. Como na imagem abaixo:
+
 ![img.png](https://github.com/lserra/gml_bi_ce/blob/main/docs/images/img_4.png)
+
 E, logo abaixo do menu principal, temos a grade de visualização e exploração dos dados.
 
 Na barra de menu principal que encontramos no topo da página, os seguintes grupos de funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
@@ -55,9 +57,7 @@ Atualmente, existem duas maneiras de redimensionar as colunas:
 * Alterando o valor da propriedade "Maximum Column Width" em menu principal -> `Settings`
 
 ### Copiar e Colar valores
-
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/4bc1bb90-38b1-4bf5-a081-0ca9028d5bc4)
-
 1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada 
 a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver imagem abaixo).
 
