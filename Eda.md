@@ -10,7 +10,7 @@ Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/)
 
 Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
 
-O Eda Tool, é uma ferramenta muito simples e fácil de usar, excelente para visuzalizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
+O Eda Tool, é uma ferramenta muito simples, intuitiva e fácil de usar, excelente para visuzalizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
 
 ### Conhecendo a ferramenta
 
@@ -22,10 +22,10 @@ E, logo abaixo do menu principal, temos a grade de visualização e exploração
 
 Na barra de menu principal que encontramos no topo da página, os seguintes grupos de funcionalidades estão disponíveis: `Actions`, `Visualize`, `Highlight` e `Settings`.
 
-* Actions: 
-* Visualize: 
-* Highlight: 
-* Settings:
+* Actions: neste grupo, encontramos funcionalidades de manipulação de dados, como por exemplo: show/hide columns, custom filter, clean column, etc.
+* Visualize: neste grupo, encontramos funcionalidades de visualização de dados, como por exemplo: gráfico de linha, gráfico de barra, gráfico de pizza, mapa de calor, etc.
+* Highlight: neste grupo, encontramos funcionalidades de destaque e sinalização que facilitam a análise de dados, como por exemplo: Destaque Dtypes (ou Highlight Dtypes), esta é uma maneira rápida de verificar e ver se seus dados foram categorizados corretamente. Ao selecionar nesta opção de menu, ele atribuirá uma cor de fundo específica a cada coluna de um tipo de dados específico.
+* Settings: neste grupo, encontramos funcionalidades de configuração da ferramenta.
 
 Uma outra possibilidade de obter estas mesmas funcionalidades, é através do `ribbon` menu:
 
