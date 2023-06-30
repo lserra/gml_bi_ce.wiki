@@ -49,7 +49,7 @@ Abaixo encontramos toas as funcionalidades disponíveis no ribbon menu.
 
 # Operações básicas
 
-### Redimensionar as colunas
+### Redimensionar colunas
 
 Atualmente, existem duas maneiras de redimensionar as colunas: 
 
@@ -73,19 +73,19 @@ a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver im
 
 **Obs.:** Você também pode colar estes valores em um editor de texto padrão, e os dados serão delimitados por tabulações automaticamente.
 
-### Exportar os dados
+### Exportar dados
 
 Para exportar/baixar os dados para um formato de arquivo CSV e salvá-los em seu próprio computador, basta selecionar a opção "Export CSV" no ribbon menu.
 
-### Alterar o tema/aparência (claro ou escuro)
+### Alterar tema/aparência (claro ou escuro)
 
 Para mudar a aparência da ferramenta para o modo claro ou escuro, basta selecionar a opção "Theme Light" (modo claro) ou "Theme Dark" (modo escuro), no ribbon menu.
 
-### Recarregar os dados
+### Recarregar dados
 
 Para recarregar os dados sem ter que sair e entrar na aplicação novamente, basta selecionar a opção "Reload Data", no ribbon menu.
 
-### Finalizar a aplicação
+### Finalizar aplicação
 
 Para finalizar a aplicação, basta selecionar a opção "Shutdown", no ribbon menu.
 
