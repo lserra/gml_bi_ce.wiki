@@ -48,6 +48,7 @@ Abaixo encontramos toas as funcionalidades disponíveis no ribbon menu.
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/51a9bb65-ad37-4f62-ab91-b69e6f7192e5)
 
 # Operações básicas
+
 ### Redimensionar as colunas
 
 Atualmente, existem duas maneiras de redimensionar as colunas: 
@@ -72,16 +73,25 @@ a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver im
 
 **Obs.:** Você também pode colar estes valores em um editor de texto padrão, e os dados serão delimitados por tabulações automaticamente.
 
-### Exportar dados
+### Exportar os dados
 
 Para exportar/baixar os dados para um formato de arquivo CSV e salvá-los em seu próprio computador, basta selecionar a opção "Export CSV" no ribbon menu.
 
-### Alterar o tema (claro ou escuro)
+### Alterar o tema/aparência (claro ou escuro)
 
 Para mudar a aparência da ferramenta para o modo claro ou escuro, basta selecionar a opção "Theme Light" (modo claro) ou "Theme Dark" (modo escuro), no ribbon menu.
 
+### Recarregar os dados
+
+Para recarregar os dados sem ter que sair e entrar na aplicação novamente, basta selecionar a opção "Reload Data", no ribbon menu.
+
+### Finalizar a aplicação
+
+Para finalizar a aplicação, basta selecionar a opção "Shutdown", no ribbon menu.
 
 # Outras funcionalidades
+
+Segue uma visão geral das funcionalidades disponíveis na ferramenta, para operações com os dados. 
 
 1. Describe: visualize todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
 2. Outlier Detection: ao visualizar colunas inteiras e flutuantes no pop-up "Descrever", você verá no canto inferior direito uma alternância para Únicos e valores discrepantes.
@@ -90,6 +100,8 @@ Para mudar a aparência da ferramenta para o modo claro ou escuro, basta selecio
 * **Agregação**: consolide dados executando diferentes agregações em colunas por um índice específico.
 * **Pivot**: este é um wrapper simples em torno de `pandas.Dataframe.pivot` e `pandas.pivot_table`.
 * **Transpor**: transponha seus dados em um índice (mas, tenha cuidado, pois os dataframes podem ficar muito amplos se o seu índice tiver muitos valores exclusivos).
+
+**NOTA:** Interessado em aumentar as suas habilidades de Análise e Exploração de Dados para o próximo nível? Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para iniciantes e especialistas, o livro digital (e-book) The EDA Guide é uma referência abrangente que tem tudo o que você precisa para começar e dominar esta técnica para garantir a qualidade dos dados e gerar insights de negócios através dos dados. Então, faça o [download](https://www.getmoreleads.com.br/download/ebook) do livro digital (e-book).
 
 # Limitações
 
