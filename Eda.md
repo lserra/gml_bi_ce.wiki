@@ -62,7 +62,7 @@ Há duas maneiras de redimensionar as colunas:
 
 1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver imagem abaixo).
 
-![image](https://github.com/lserra/gml_bi_ce/assets/7805756/fa6552ee-9e5c-4710-9d2f-a39cf896226d)
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/8b4de302-70b1-4861-a00c-72d2fce3580d)
 
 2. Quando este popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção "Include Headers"
 
