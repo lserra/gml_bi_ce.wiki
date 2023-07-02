@@ -29,7 +29,7 @@ Na barra de menu principal que encontramos no topo da página, os seguintes grup
 
 Uma outra possibilidade de obter estas mesmas funcionalidades, é através do `ribbon` menu:
 
-![image](https://github.com/lserra/gml_bi_ce/assets/7805756/ce36ced7-e895-47d0-ac9f-83147fb82e7c)
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/f65890aa-177e-4a6d-abc6-5b14d558c706)
 
 Como funciona este ribbon menu? 
 
