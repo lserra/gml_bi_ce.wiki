@@ -93,7 +93,7 @@ Para finalizar a aplicação, basta selecionar a opção "Shutdown", no ribbon m
 Segue uma visão geral das outras funcionalidades disponíveis na ferramenta, para realizar operações com os dados. 
 
 1. **Describe**: permite visualizar todas as colunas e seus tipos de dados, bem como detalhes individuais de cada coluna.
-2. **Outlier Detection**: possibilita visualizar colunas inteiras e flutuantes através da janela pop-up "Describe", onde você verá no canto inferior direito uma alternância para valores únicos e valores discrepantes.
+2. **Outlier Detection**: possibilita visualizar colunas inteiras e flutuantes através da janela popup "Describe", onde você verá no canto inferior direito uma alternância para valores únicos e valores discrepantes.
 3. **Summarize Data**: esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados. As operações disponíveis são:
 
     * **Agregação**: usado para executar diferentes agregações em colunas por um índice específico.
