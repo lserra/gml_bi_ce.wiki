@@ -105,7 +105,7 @@ Segue uma visão geral das outras funcionalidades disponíveis na ferramenta, pa
 6. **Duplicates**: remover colunas/valores duplicados, bem como extrair dados duplicados em instâncias separadas.
 7. **Charts**: criar gráficos personalizados com base em seus dados, como por exeplo: line, bar, stacked, pie, heat map, etc.
 
-Estas são algumas das funcionalidades existentes e que estão disponíveis na ferramenta, para ajudar você na busca contínua de melhoraria da qualidade dos dados e também a impulsionar as suas análises e obter ótimos insights.
+Estas são algumas das funcionalidades existentes e que estão disponíveis na ferramenta, para ajudar você na busca contínua de melhoria da qualidade dos dados e também impulsionar as suas análises de forma a obter ótimos insights.
 
 **IMPORTANTE:** Interessado em levar as suas habilidades de Análise e Exploração de Dados (EDA) para o próximo nível? 
 
