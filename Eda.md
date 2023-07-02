@@ -96,7 +96,7 @@ Segue uma visão geral das outras funcionalidades disponíveis na ferramenta, pa
 2. **Outlier Detection**: possibilita visualizar colunas inteiras e flutuantes através da janela pop-up "Describe", onde você verá no canto inferior direito uma alternância para valores únicos e valores discrepantes.
 3. **Summarize Data**: esta é uma funcionalidade muito poderosa que permite criar novos dados a partir dos dados carregados. As operações disponíveis são:
 
-    * **Agregação**: usado para consolidar os dados executando diferentes agregações em colunas por um índice específico.
+    * **Agregação**: usado para executar diferentes agregações em colunas por um índice específico.
     * **Pivot**: usado para inverter a forma como os dados são visualizados na tabela, o que está na linha passa a ser coluna e vice-versa.
     * **Transpor**: usado para transpor seus dados em um índice.
 
