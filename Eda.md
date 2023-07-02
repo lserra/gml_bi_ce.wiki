@@ -60,7 +60,7 @@ Há duas maneiras de redimensionar as colunas:
 
 ![image](https://github.com/lserra/gml_bi_ce/assets/7805756/40ca5db7-e92b-4cbb-b5d0-3bcb7a31e989)
 
-1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver imagem abaixo).
+1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada a tecla Shift, clique em outra célula. Isso acionará uma janela popup (ver imagem abaixo).
 
 <img src="https://github.com/lserra/gml_bi_ce/assets/7805756/8b4de302-70b1-4861-a00c-72d2fce3580d" alt="janela pop-up" width="400" height="400">
 
