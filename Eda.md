@@ -58,11 +58,11 @@ Há duas maneiras de redimensionar as colunas:
 
 ### Copiar e Colar valores
 
-![image](https://github.com/lserra/gml_bi_ce/assets/7805756/4bc1bb90-38b1-4bf5-a081-0ca9028d5bc4)
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/40ca5db7-e92b-4cbb-b5d0-3bcb7a31e989)
 
 1. Para fazer a seleção das células, pressione a tecla Shift e clique em uma célula em seguida mantendo pressionada a tecla Shift, clique em outra célula. Isso acionará uma janela pop-up (ver imagem abaixo).
 
-![image](https://github.com/lserra/gml_bi_ce/assets/7805756/d48235aa-74a5-4f4b-a871-a41c86bf9402)
+![image](https://github.com/lserra/gml_bi_ce/assets/7805756/fa6552ee-9e5c-4710-9d2f-a39cf896226d)
 
 2. Quando este popup aparecer, escolha se deseja incluir cabeçalhos em sua cópia clicando na caixa de seleção "Include Headers"
 
