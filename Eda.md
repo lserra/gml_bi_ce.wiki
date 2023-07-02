@@ -10,7 +10,7 @@ Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/)
 
 Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
 
-O Eda Tool, é uma ferramenta muito simples, intuitiva e fácil de usar, excelente para visuzalizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
+O Eda Tool, é uma ferramenta muito simples, intuitiva e fácil de usar, excelente para visualizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
 
 ### Conhecendo a ferramenta
 
