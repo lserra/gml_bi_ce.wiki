@@ -1,4 +1,4 @@
-# Sobre o Eda Tool
+# Sobre o Edatool
 
 Para gerar insights de negócios através dos dados, é preciso que esses dados sejam de qualidade. E, para garantir a qualidade dos dados, é possível usar a Análise Exploratória de Dados (EDA). Através dela é possível identificar erros e detectar desvios.
 
@@ -10,7 +10,7 @@ Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/)
 
 Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
 
-O Eda Tool, é uma ferramenta muito simples, intuitiva e fácil de usar, excelente para visualizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
+O Edatool, é uma ferramenta muito simples, intuitiva e fácil de usar, excelente para visualizar e explorar os dados com alguns poucos cliques do mouse, e ainda gerar insights de negócios valiosos.
 
 ### Conhecendo a ferramenta
 
@@ -120,7 +120,7 @@ Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para inic
 - Esta versão do aplicativo não foi criada ou testada para rodar no Windows, apenas em Linux e Mac.
 - Para rodar no Windows recomendamos o uso do Docker. ([Para saber mais sobre o Docker](https://docs.docker.com/get-docker/))
 
-# Como usar o Eda Tool
+# Como usar o Edatool
 
 1-Após clonar o repositório e baixar o banco de dados, você precisa mover este banco de
 dados para o seguinte caminho: `../gml_bi_ce/data/output`
