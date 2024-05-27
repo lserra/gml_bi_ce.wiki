@@ -14,5 +14,5 @@ Então, divirta-se!
 - [Conceitos básicos](https://github.com/lserra/gml_bi_ce/wiki/Conceitos)
 - [Como instalar](https://github.com/lserra/gml_bi_ce/wiki/Instalar)
 - [Como usar o Dashtool](https://github.com/lserra/gml_bi_ce/wiki/Dash)
-- [Como usar o Eda](https://github.com/lserra/gml_bi_ce/wiki)
+- [Como usar o Edatool](https://github.com/lserra/gml_bi_ce/wiki)
 - [Boas práticas](https://github.com/lserra/gml_bi_ce/wiki)
