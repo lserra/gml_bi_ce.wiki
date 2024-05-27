@@ -63,8 +63,8 @@ As seções descritas acima podem ser visualizadas na figura abaixo:
 - Os dados disponibilizados é uma parte do banco de dados completo.
 - O banco de dados completo contém mais de 30 milhões de empresas.
 - Para usar este banco de dados completo, você precisa escolher
-  um [Plano](https://www.getmoreleads.com.br/plan/) e utilizar a nossa Solução Cloud.
-- Ou você pode [fazer contato](mailto:service@getmoreleads.com.br), para saber mais
+  um [Plano](http://www.leadsgeneration.com.br/) e utilizar a nossa Solução Cloud.
+- Ou você pode [fazer contato](mailto:comercial@getmoreleads.com.br), para saber mais
   sobre listas segmentadas que estejam mais adequado às suas necessidades.
 - Esta versão do aplicativo não foi criada ou testada para rodar no Windows, apenas em
   Linux e Mac.
