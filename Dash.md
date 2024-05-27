@@ -1,4 +1,4 @@
-# Sobre o Dash Tool
+# Sobre o Dashtool
 
 Ferramenta de análise de dados, que permite filtrar e segmentar as empresas de acordo com as suas necessidades, para obter mais leads e como consequência aumentar as vendas e também a receita.
 
@@ -11,11 +11,11 @@ Esta é uma aplicação open-source e segue as regras de [licenciamento GNU](htt
 
 # Como funciona?
 
-Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/) o banco de dados.
+Primeiramente, você precisa [baixar](http://www.leadsgeneration.com.br/) o banco de dados.
 
 Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
 
-O **Dash Tool**, é uma ferramenta muito simples e fácil de usar, excelente para obter
+O **Dashtool**, é uma ferramenta muito simples e fácil de usar, excelente para obter
 informações rápidas e gerar leads. 
 
 A ferramenta apresenta as seguintes seções: about the data, filter by, data indicators, data aggregate, data distribution, data preview, data protection.
@@ -70,7 +70,7 @@ As seções descritas acima podem ser visualizadas na figura abaixo:
   Linux e Mac.
 - Para rodar no Windows recomendamos o uso do Docker. ([Para saber mais sobre o Docker](https://docs.docker.com/get-docker/))
 
-# Como usar o Dash Tool
+# Como usar o Dashtool
 
 1-Após clonar o repositório e baixar o banco de dados, você precisa mover este banco de
 dados para o seguinte caminho: `../gml_bi_ce/data/output`
