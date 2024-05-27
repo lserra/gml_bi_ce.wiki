@@ -6,7 +6,7 @@ Esta é uma aplicação open-source e segue as regras de [licenciamento GNU](htt
 
 # Como funciona?
 
-Primeiramente, você precisa [baixar](https://www.getmoreleads.com.br/download/) o banco de dados.
+Primeiramente, você precisa [baixar](http://www.leadsgeneration.com.br/) o banco de dados.
 
 Este banco de dados contém 6M de empresas e o tamanho é de aproximadamente 500MB.
 
@@ -109,14 +109,14 @@ Estas são algumas das funcionalidades existentes e que estão disponíveis na f
 
 **IMPORTANTE:** Interessado em levar as suas habilidades de Análise e Exploração de Dados (EDA) para o próximo nível? 
 
-Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para iniciantes e especialistas, o livro digital (e-book) _The EDA Guide_ é uma referência abrangente que tem tudo o que você precisa para começar e dominar esta técnica para garantir a qualidade dos dados e gerar insights de negócios através dos dados. Então, faça o [download](https://www.getmoreleads.com.br/download/ebook) do livro digital (e-book).
+Aprenda EDA em 100 páginas. Um tutorial rápido e prático. Projetado para iniciantes e especialistas, o livro digital (e-book) _The EDA Guide_ é uma referência abrangente que tem tudo o que você precisa para começar e dominar esta técnica para garantir a qualidade dos dados e gerar insights de negócios através dos dados. Então, faça o [download](http://www.leadsgeneration.com.br/download/ebook) do livro digital (e-book).
 
 # Limitações
 
 - Os dados disponibilizados é uma parte do banco de dados completo.
 - O banco de dados completo contém mais de 30 milhões de empresas.
-- Para usar este banco de dados completo, você precisa escolher um [Plano](https://www.getmoreleads.com.br/plan/) e utilizar a nossa Solução Cloud.
-- Ou você pode [fazer contato](mailto:service@getmoreleads.com.br), para saber mais sobre listas segmentadas que estejam mais adequado às suas necessidades.
+- Para usar este banco de dados completo, você precisa escolher um [Plano](http://www.leadsgeneration.com.br/) e utilizar a nossa Solução Cloud.
+- Ou você pode [fazer contato](mailto:comercial@getmoreleads.com.br), para saber mais sobre listas segmentadas que estejam mais adequado às suas necessidades.
 - Esta versão do aplicativo não foi criada ou testada para rodar no Windows, apenas em Linux e Mac.
 - Para rodar no Windows recomendamos o uso do Docker. ([Para saber mais sobre o Docker](https://docs.docker.com/get-docker/))
 
