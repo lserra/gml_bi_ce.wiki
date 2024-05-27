@@ -53,7 +53,7 @@ Para oferecer suporte eficiente a essa carga de trabalho, é essencial reduzir a
 
 O GML Data Warehouse, é uma parte do GML Data Lake (banco de dados completo). Este banco de dados contém mais de 30 milhões de empresas.
 
-Para ter acesso e usar este banco de dados completo, você precisa escolher um [Plano](https://www.getmoreleads.com.br/plan/) e utilizar a nossa Solução Cloud.
+Para ter acesso e usar este banco de dados completo, você precisa escolher um [Plano](http://www.leadsgeneration.com.br/) e utilizar a nossa Solução Cloud.
 
-Ou você pode [fazer contato](mailto:service@getmoreleads.com.br), para saber mais sobre listas segmentadas que estejam mais adequado às suas necessidades.
+Ou você pode [fazer contato](mailto:comercial@getmoreleads.com.br), para saber mais sobre listas segmentadas que estejam mais adequado às suas necessidades.
 
