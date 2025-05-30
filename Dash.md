@@ -51,7 +51,7 @@ que institui a **Política de Dados Abertos** e pela
 que regulamenta a **Garantia de acesso a Informações** previsto na Constituição Federal.
 Apesar da legalidade, respeitamos aqueles que expressam ativamente seu desejo em ocultar 
 seus dados. Para isso utilize o link para 
-[Solicitar Privacidade](https://www.getmoreleads.com.br/privacidade/optout).
+[Solicitar Privacidade](https://docs.google.com/forms/d/e/1FAIpQLSdZHasbzkF4elevb2V7XuM8q3FPrwYqdkQwpUs_sHBHKpOP7w/viewform).
 
 
 As seções descritas acima podem ser visualizadas na figura abaixo:
